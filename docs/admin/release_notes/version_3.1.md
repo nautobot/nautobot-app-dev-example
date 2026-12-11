@@ -9,6 +9,43 @@ This document describes all new features and changes in the release. The format 
 
 <!-- towncrier release notes start -->
 
+## [v3.1.3 (2026-12-11)](https://github.com/nautobot/nautobot-app-dev-example/releases/tag/v3.1.3)
+
+### Added
+
+- [#180](https://github.com/nautobot/nautobot-app-dev-example/issues/180) - Added opt-in ephemeral Docker host ports for the development environment via the `ephemeral_ports` invoke setting.
+
+### Changed
+
+- [#180](https://github.com/nautobot/nautobot-app-dev-example/issues/180) - Aligned the `docs` container to serve and publish on port 8001, matching `mkdocs.yml` and Nautobot core.
+
+### Dependencies
+
+- [#183](https://github.com/nautobot/nautobot-app-dev-example/issues/183) - Updated pinned `ruff` version from `~0.8.6` to `0.16.4`.
+- [#189](https://github.com/nautobot/nautobot-app-dev-example/issues/189) - Updated dependency `gitpython` to `3.1.62`.
+- [#190](https://github.com/nautobot/nautobot-app-dev-example/issues/190) - Updated dependency `django` to `5.2.17`.
+- [#191](https://github.com/nautobot/nautobot-app-dev-example/issues/191) - Updated dependency `pyjwt` to `2.15.0`.
+- [#192](https://github.com/nautobot/nautobot-app-dev-example/issues/192) - Updated dependency `urllib3` to `2.8.0`.
+- [#194](https://github.com/nautobot/nautobot-app-dev-example/issues/194) - Updated dependency `oauthlib` to `4.0.0`.
+- [#200](https://github.com/nautobot/nautobot-app-dev-example/issues/200) - Updated dependency `certifi` to `2026.10.18`.
+- [#201](https://github.com/nautobot/nautobot-app-dev-example/issues/201) - Updated dependency `oauthlib` to `4.0.1`.
+
+### Documentation
+
+- [#186](https://github.com/nautobot/nautobot-app-dev-example/issues/186) - Updated "Contributing" documentation about changelog fragment best practices.
+
+### Housekeeping
+
+- [#185](https://github.com/nautobot/nautobot-app-dev-example/issues/185) - Added a `NAUTOBOT_SHOW_DJDT_TOOLBAR` environment variable to the development configuration that turns django-debug-toolbar off for the whole development server, alongside the existing per-request `X-Disable-Debug-Toolbar` header, and documented both in the development environment guide.
+- [#186](https://github.com/nautobot/nautobot-app-dev-example/issues/186) - Updated `invoke markdownlint` to also cover changelog fragments not yet added to the docs.
+- [#186](https://github.com/nautobot/nautobot-app-dev-example/issues/186) - Updated dependency `towncrier` to `~26.9.0`.
+- [#187](https://github.com/nautobot/nautobot-app-dev-example/issues/187) - Added a GitHub Actions workflow to automatically merge Dependabot PRs that only update the lockfile for transitive dependencies.
+- [#188](https://github.com/nautobot/nautobot-app-dev-example/issues/188) - Fixed dependabot automerge using poetry show --with playwright.
+- [#188](https://github.com/nautobot/nautobot-app-dev-example/issues/188) - Fixed the dependabot automerge unittest so that it will fail when trying to use a group that is not declared in pyproject.toml.
+- [#202](https://github.com/nautobot/nautobot-app-dev-example/issues/202) - Removed the GH_NAUTOBOT_BOT_TOKEN from the prepare_release.yml workflow.
+- Rebaked from the cookie `nautobot-app-v3.1.4`.
+- Updates GHA pinned version for 3rd party actions that we use in all NTC repos. This gets rid of all the node 20 deprecation notices in our action runs.
+
 ## [v3.1.2 (2026-07-01)](https://github.com/nautobot/nautobot-app-dev-example/releases/tag/v3.1.2)
 
 ### Housekeeping
