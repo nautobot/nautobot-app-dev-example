@@ -1,1 +1,0 @@
-Removed the GH_NAUTOBOT_BOT_TOKEN from the prepare_release.yml workflow.
