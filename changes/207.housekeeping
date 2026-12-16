@@ -1,0 +1,1 @@
+Added `invoke lint` task to run all linters, and changed `invoke djhtml` to skip when the app has no templates directory.
