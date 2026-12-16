@@ -984,10 +984,7 @@ def djhtml(context, check=False, fix=True):
     """Run djhtml to format Django HTML templates."""
     command = "djhtml -t 4 nautobot_dev_example/templates/"
 
-    if check:
-        command += " --check"
-
-    if not fix:
+    if check or not fix:
         command += " --check"
 
     exit_code = 0 if run_command(context, command, warn=True) else 1
