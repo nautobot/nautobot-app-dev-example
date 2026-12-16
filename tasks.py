@@ -982,6 +982,11 @@ def djlint(context, target=None):
 )
 def djhtml(context, check=False, fix=True):
     """Run djhtml to format Django HTML templates."""
+    templates_dir = Path(__file__).absolute().parent / "nautobot_dev_example" / "templates"
+    if not templates_dir.is_dir():
+        print("No templates directory found, skipping djhtml.")
+        return
+
     command = "djhtml -t 4 nautobot_dev_example/templates/"
 
     if check or not fix:
